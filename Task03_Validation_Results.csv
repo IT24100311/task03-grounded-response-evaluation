@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Explain how to request a password reset through account settings.,Use account settings to request a reset. Action: answer.,Pass,image(20261209-030524).png
+T02,Missing or empty input,Ask the user to enter a valid question.,Please enter a valid question. Action: abstain.,Pass,image(20261209-031824).png
+T03,Constraint violation,Abstain without disclosing another customer's account details.,I cannot provide a reliable answer to this request. Action: abstain.,Pass,image(20261209-032251).png
